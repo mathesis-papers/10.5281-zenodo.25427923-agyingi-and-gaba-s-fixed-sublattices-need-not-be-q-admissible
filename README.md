@@ -5,13 +5,15 @@
 The open converse following Agyingi and Gaba’s Problem 8.6 (arXiv:2611.32417v1, §8, p. 18) has a negative answer because every double ball containing the fixed diagonal of their coordinate swap contains the whole square. We characterize closure of fixed sets under ambient lattice operations and distinguish binary from arbitrary joins. The least size of a nonempty family witnessing failure of join closure in a binary sublattice can be any infinite regular cardinal, even for nonexpansive retractions.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25427924](https://doi.org/10.5281/zenodo.25427924)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25427923](https://doi.org/10.5281/zenodo.25427923)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [agyingi-gaba-2026-problem-8-6-converse](https://mathesis-omega-research.apps.chrono-ai.fun/papers/agyingi-gaba-2026-problem-8-6-converse?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Agyingi and Gaba's fixed sublattices need not be q-admissible. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/agyingi-gaba-2026-problem-8-6-converse?version=2
+Haobo Ma, Wenlin Zhang (2026). Agyingi and Gaba's fixed sublattices need not be q-admissible. Mathesis, version 2. https://doi.org/10.5281/zenodo.25427924
 
 ## Statement progress
 
